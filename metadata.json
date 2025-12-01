@@ -1,0 +1,5 @@
+{
+  "name": "Nano Studio",
+  "description": "AI-powered image editor optimized for e-commerce. Use natural language to enhance product photos for your store using Gemini 2.5 Flash Image.",
+  "requestFramePermissions": []
+}
